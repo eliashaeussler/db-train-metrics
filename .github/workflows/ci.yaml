@@ -14,7 +14,7 @@ permissions:
 jobs:
   prepare:
     name: 'Prepare workflow'
-    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@d9c5961edfa5aecfef56ece1914bdd0dffb23c64 # 1.1.34
+    uses: eliashaeussler/gha/.github/workflows/preparation.yaml@05956a0464edfb8656f6a1b51571376160b52c4d # 1.1.35
 
   checks:
     name: 'Checks'
@@ -26,7 +26,7 @@ jobs:
       contents: read
       security-events: write
 
-    uses: eliashaeussler/gha/.github/workflows/checks.yaml@d9c5961edfa5aecfef56ece1914bdd0dffb23c64 # 1.1.34
+    uses: eliashaeussler/gha/.github/workflows/checks.yaml@05956a0464edfb8656f6a1b51571376160b52c4d # 1.1.35
     with:
       composer: false
 
@@ -42,7 +42,7 @@ jobs:
 
     steps:
       - name: 'Checkout'
-        uses: eliashaeussler/gha/.github/actions/checkout@d9c5961edfa5aecfef56ece1914bdd0dffb23c64 # 1.1.34
+        uses: eliashaeussler/gha/.github/actions/checkout@05956a0464edfb8656f6a1b51571376160b52c4d # 1.1.35
 
       - name: 'Setup Python'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
